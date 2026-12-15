@@ -14,5 +14,5 @@ Verified using **Icarus Verilog** and **EPWave** on EDA Playground (testing over
 [<Waveform of 8-Bit ALU.png>]
 
 ## Files
-- `alu_8bit.v` — RTL design module
-- `alu_8bit_tb.v` — Testbench
+- [alu_8bit.v](alu_8bit.v) — RTL design module
+- [alu_8bit_tb.v](alu_8bit_tb.v) — Testbench

@@ -3,15 +3,15 @@
 A synthesizable, latch-free 8-bit combinational ALU supporting 8 arithmetic, bitwise logic, and shift operations with `Carry_Out` and `Zero_Flag` status indicators.
 
 ## Block Diagram
-[8-Bit%20ALU%20Block%20Diagram.jpg]
+[<8-Bit ALU Block Diagram.png>]
 
 ## Opcode Table
-[8-Bit%20ALU%20Opcode%20Table.jpg]
+[<8-Bit ALU Opcode Table.png>]
 
 ## Simulation Waveform
 Verified using **Icarus Verilog** and **EPWave** on EDA Playground (testing overflow carry `255 + 1`, zero-flag `25 - 25`, and all logic/shift operations).
 
-[Waveform%20of%208-Bit%20ALU.png]
+[<Waveform of 8-Bit ALU.png>]
 
 ## Files
 - `alu_8bit.v` — RTL design module
